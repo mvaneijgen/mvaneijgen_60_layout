@@ -1,16 +1,25 @@
-# mvaneijgen_60_layout
+# Handwired 60% keyboard
 
-![mvaneijgen_60_layout](https://i.imgur.com/xAyqNb0.jpg)
+![My 68-key keyboard with grey front-printed keycaps, a red Escape key and dedicated arrows](images/mvaneijgen-60.webp)
 
-Layout can be found here http://www.keyboard-layout-editor.com/#/gists/402be2e06a8f2562e017f718c4017672
+I kept the full number row and dedicated arrows on this 68-key board. The four keys down the right edge control mute, play/pause, volume up and volume down.
 
-A numpad with custom fucntion keys and switch layout for gaming. This keybaord will be part of a other custom keyboard called `mvaneijgen_keyboard_split`.
+[Build notes and photo](https://mvaneijgen.nl/keyboard/?board=sixty) · [QMK keymap](keymaps/default/keymap.c) · [Switch matrix](mvaneijgen_60_layout.h)
 
-Keyboard Maintainer: [mvaneijgen](https://github.com/mvaneijgen)  
-Hardware Supported: Pro Micro (ATmega32U4)
+## Using the keymap
 
-Make example for this keyboard (after setting up your build environment):
+- Tap **F** to type `f`, or hold it for Shift. **J** works the same way on the right hand.
+- Hold the key to the left of the spacebar for numbers and symbols. Hold the key to the right for navigation and media controls.
+- Hold **Esc** and tap **Tab** to toggle gaming mode. This lets you hold movement keys like **A** and **D** without triggering home row modifiers.
 
-    make mvaneijgen_60_layout:default
+## Building the firmware
 
-See the [build environment setup](https://docs.qmk.fm/#/getting_started_build_tools) and the [make instructions](https://docs.qmk.fm/#/getting_started_make_guide) for more information. Brand new to QMK? Start with our [Complete Newbs Guide](https://docs.qmk.fm/#/newbs).
+The board uses a Pro Micro (ATmega32U4) and a 5 × 15 switch matrix.
+
+This firmware uses legacy QMK headers and keycodes. With a compatible [QMK environment](https://docs.qmk.fm/newbs_getting_started), place this repository in `keyboards/mvaneijgen_60_layout` and run the [build command](https://docs.qmk.fm/getting_started_make_guide) from the QMK root directory.
+
+```sh
+make mvaneijgen_60_layout:default
+```
+
+Maintained by [Mitchel van Eijgen](https://github.com/mvaneijgen).
